@@ -1,4 +1,4 @@
-
+While you are on any branch master or krishna or feature1 etc...if you do git pull it will fetch plus merge, if you git checkout it just gets the copy of it to your local branch.
 
 To fetch the list of git branches including dev type : `git branch -a`
 
