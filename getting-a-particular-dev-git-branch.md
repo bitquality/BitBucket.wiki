@@ -23,8 +23,21 @@ git status:
 This will list files that are changed but not committed, and files that are changed, staged  but not committed.
 
 
+git reset:
+
+unstage all the changes which were staged to commit
 
 
+Now if you want to stage only one file for commit among multiple:
 
+git add src/karma.conf.js
 
+type git status every time to know what files are ready for commit
 
+git stash save
+
+to save all the files
+
+git stash list
+
+to list all the stash changes
