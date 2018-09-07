@@ -34,10 +34,10 @@ git add src/karma.conf.js
 
 type git status every time to know what files are ready for commit
 
-git stash save
+git stash save:
 
 to save all the files
 
-git stash list
+git stash list:
 
 to list all the stash changes
