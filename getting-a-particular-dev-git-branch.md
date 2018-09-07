@@ -41,3 +41,12 @@ to save all the files
 git stash list:
 
 to list all the stash changes
+
+
+to git pop changes onto another branch:
+
+git stash save
+git branch xxx HEAD??? may be not required
+git checkout xxx
+git stash pop
+
