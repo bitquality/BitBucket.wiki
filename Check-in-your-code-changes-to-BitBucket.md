@@ -5,6 +5,18 @@
 
     Change the current working directory to your local repository.
 
+   **Before we start pushing our changes we need to get the master branch changes , merge and resolve merge conflicts. And then commit your changes.**
+
+    To merge changes:
+
+    from your local branch: `git pull origin master`
+
+    from your local branch :  git merge
+
+    The changes will be the changes to commit (which appear in green), changes to be committed (appear in red) and untracked files.
+
+ The merge conflict files and folders appear in blue color..Go to each file and resolve conflicts..
+
     Stage the file for commit to your local repository.
 
     `git add <filename.js>`
