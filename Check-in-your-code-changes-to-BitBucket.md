@@ -11,7 +11,7 @@
 
     from your local branch: `git pull origin master`
 
-    from your local branch :  git merge
+    from your local branch :  git merge master
 
     The changes will be the changes to commit (which appear in green), changes to be committed (appear in red) and untracked files.
 
